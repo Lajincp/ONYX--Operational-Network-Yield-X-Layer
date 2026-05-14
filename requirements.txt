@@ -1,0 +1,5 @@
+flask
+pycryptodome
+stegano
+Pillow
+flask-login
